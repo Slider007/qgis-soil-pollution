@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+/dist/
+/tests/_out/
+/tests/_profile/
+/tests/_out.log
+CLAUDE.local.md
+.private/
